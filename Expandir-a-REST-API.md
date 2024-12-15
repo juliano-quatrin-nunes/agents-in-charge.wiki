@@ -20,6 +20,8 @@ Após realizada a requisição é chamado um bloco de função 'Check program' q
 
 Existe também uma rota especial para o thing description, o qual fica armazenado na própria REST API e é distribuído ao agente através da sua própria rota. 
 
+Os blocos de Client-Read e Client-Write são da biblioteca utilizada para se comunicar com OPC-UA. Eles são responsáveis por ler e escrever diretamente nas memórias do CLP.
+
 ---
 
 # GET e POST
