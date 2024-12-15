@@ -38,6 +38,8 @@ A imagem acima mostra a configuração de uma requisição GET, que segue o mesm
 
 As imagens acima mostram o subflow dos blocos de GET e POST, respectivamente. Ambos possuem um bloco de "Authorize" que verifica um token salvo em variável de ambiente, para tornar a API mais segura, de forma que apenas com o token correto a requisição vai funcionar.
 
+Para o flow do POST existe uma validação do payload (input do usuário) que verifica se o que foi enviado na requisição faz sentido e é compatível com a lógica desenvolvida.
+
 ---
 
 # Authorize
