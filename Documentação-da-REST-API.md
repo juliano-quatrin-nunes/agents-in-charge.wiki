@@ -18,7 +18,7 @@ Obtém o estado atual da esteira principal da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual da esteira principal
     * true para ligada
     * false para desligada
@@ -66,7 +66,7 @@ Obtém o estado atual da esteira de descarte de peças da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual da esteira de descarte de peças
     * true para ligada
     * false para desligada
@@ -114,7 +114,7 @@ Obtém o estado atual da trava da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual da trava
     * true para ligada
     * false para desligada
@@ -162,7 +162,7 @@ Obtém o estado atual do braço de descarte da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do braço de descarte
     * true para ligada
     * false para desligada
@@ -210,7 +210,7 @@ Obtém o estado atual do sensor de chegada de peça da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do sensor
     * true para peça presente
     * false para peça ausente
@@ -231,7 +231,7 @@ Obtém o estado atual do sensor de parada de peça da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do sensor
     * true para peça presente
     * false para peça ausente
@@ -252,7 +252,7 @@ Obtém o estado atual do sensor de tamanho de peça da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do sensor
     * true para peça presente
     * false para peça ausente
@@ -273,7 +273,7 @@ Obtém o estado atual do sensor de descarte de peça da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do sensor
     * true para peça presente
     * false para peça ausente
@@ -294,9 +294,51 @@ Obtém o estado atual do sensor de descarte de peça da bancada Separating.
   "status": true
 }
 ```
-* message: Mensagem indicando o sucesso da requisiçao
+* message: Mensagem indicando o sucesso da requisição
 * status: Estado atual do sensor
     * true para peça presente
     * false para peça ausente
+ 
+---
+
+## Next Bench
+
+### GET `/separating/nextBench`
+
+#### Descrição:
+Obtém a disponibilidade da próxima bancada.
+
+#### Response:
+```json
+{
+  "message": "Estado obtido com sucesso.",
+  "status": true
+}
+```
+* message: Mensagem indicando o sucesso da requisiçao
+* status: Estado da próxima bancada
+    * true para bancada disponível
+    * false para bancada ocupada
+ 
+---
+
+## Communicator
+
+### POST `/separating/communicator`
+
+#### Descrição:
+Envia o estado de disponibilidade para bancada anterior.
+
+#### Response:
+```json
+{
+  "message": "Estado alterado com sucesso.",
+  "status": true
+}
+```
+* message: Mensagem indicando o sucesso da requisição
+* status: Estado para a próxima bancada
+    * true para bancada disponível
+    * false para bancada ocupada
  
 ---
