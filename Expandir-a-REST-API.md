@@ -37,6 +37,9 @@ A imagem acima mostra a configuração de uma requisição GET, que segue o mesm
 ![Texto alternativo](https://github.com/juliano-quatrin-nunes/agents-in-charge/blob/main/IMG-20241210-WA0016.jpg?raw=true)
 
 As imagens acima mostram o subflow dos blocos de GET e POST, respectivamente. Ambos possuem um bloco de "Authorize" que verifica um token salvo em variável de ambiente, para tornar a API mais segura, de forma que apenas com o token correto a requisição vai funcionar.
+---
+
+# Authorize
 
 O fluxo do bloco de "Authorize" pode ser visto na imagem abaixo.
 
