@@ -30,7 +30,11 @@ Este repositório contém um sistema de gerenciamento para a bancada **separatin
    cd <NOME_DO_REPOSITORIO>
     ```
 
-3. Execute o comando para inicializar o projeto:  
+3. Crie as variáveis de ambiente necessárias no arquivo `.env`, seguindo o exemplo do arquivo `.env.example`.
+   Obs: Caso queira rodar localmente, a única variável necessária é a API_AUTHORIZATION_TOKEN, a outra variável deve ser setada quando rodando junto a um domínio em produção.
+
+
+4. Execute o comando para inicializar o projeto:  
    ```bash  
    sudo docker compose up
     ```
