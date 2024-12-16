@@ -35,9 +35,16 @@ Este repositório contém um sistema de gerenciamento para a bancada **separatin
   **Obs:** Caso queira rodar localmente, a única variável necessária é a API_AUTHORIZATION_TOKEN, a outra variável deve ser setada quando rodando junto a um domínio em produção.
 
 
-4. Execute o comando para inicializar o projeto:  
+4. Inicie os container utilizando o `docker compose`. 
+
+   * Caso seja um ambiente de desenvolvimento, rode:  
    ```bash  
-   sudo docker compose up
+   sudo docker compose -f docker-compose-dev.yml up -d
+    ```
+
+   * Caso seja o ambiente de produção, rode:
+   ```bash  
+   sudo docker compose up -d
     ```
 
 Isso irá
