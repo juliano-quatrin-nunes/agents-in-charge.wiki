@@ -48,3 +48,7 @@ Para o flow do **POST**, existe uma validação do payload (input do usuário), 
 O fluxo do bloco **"Authorize"** pode ser visto na imagem abaixo:
 
 ![Texto alternativo](https://github.com/juliano-quatrin-nunes/agents-in-charge/blob/main/IMG-20241210-WA0017.jpg?raw=true)
+
+Esse bloco utiliza a variável de ambiente chamada API_AUTHORIZATION_TOKEN, que deve ser definida no arquivo `.env`, na raiz do diretório do projeto. Para que a API funcione adequadamente, é necessário passar o parâmetro `Authorization` no header da requisição HTTP, contendo exatamente o mesmo token definido nessa variável de ambiente.
+
+O objetivo desse tipo de autenticação é manter a API segura para que clientes mal intencionados não possam acessar ou alterar o estado dos componentes da bancada LAI apenas tendo o _endpoint_ e o _host_ corretos.
